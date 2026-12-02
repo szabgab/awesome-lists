@@ -25,6 +25,7 @@ If for nothing else, then to provide an opportunity for someone who has not cont
 * [Awesome Android UI/UX list](https://github.com/wasabeef/awesome-android-ui)
 * [Awesome Linux Software](https://github.com/luong-komorebi/Awesome-Linux-Software)
 * [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin)
+* [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 * [Awesome Computer-Vision](https://github.com/jbhuang0604/awesome-computer-vision)
 * [Awesome Frontend Developer Career Path](https://github.com/fulyaertay/Front-End-Developer-Path)
 * [An awesome & curated list of best applications and tools for Windows](https://github.com/Awesome-Windows/Awesome)
