@@ -56,6 +56,7 @@ If for nothing else, then to provide an opportunity for someone who has not cont
 
 * [Awesome Jev](https://github.com/AbdelStark/awesome-typesafe-jev) - Source-backed resources for TypeSafe Jev, including SDKs, integrations, applications, and independent evaluations.
 * [Awesome YouTube Transcripts](https://github.com/tubeagentkit/awesome-youtube-transcripts) - Libraries, APIs, MCP servers, agent skills and apps for getting YouTube transcripts and subtitles.
+* [Free No-Ads Tools 2026](https://github.com/Aa8601213213/free-no-ads-tools-2026) - Bilingual (English & Chinese) curated list of free, open-source, zero-ad alternatives to paid software with hands-on comparison guides.
 
 ## README Lists
 
