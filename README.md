@@ -56,6 +56,7 @@ If for nothing else, then to provide an opportunity for someone who has not cont
 
 * [Awesome Jev](https://github.com/AbdelStark/awesome-typesafe-jev) - Source-backed resources for TypeSafe Jev, including SDKs, integrations, applications, and independent evaluations.
 * [Awesome YouTube Transcripts](https://github.com/tubeagentkit/awesome-youtube-transcripts) - Libraries, APIs, MCP servers, agent skills and apps for getting YouTube transcripts and subtitles.
+* [Awesome Windows to Mac](https://github.com/open-lists/awesome-windows-to-mac) - macOS tools for people who switched from Windows: window snapping, a taskbar, Alt+Tab, keyboard and mouse, clipboard and file managers.
 
 ## README Lists
 
