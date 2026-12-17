@@ -49,6 +49,13 @@ If for nothing else, then to provide an opportunity for someone who has not cont
 * [Awesome AI Coding Sandboxes](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) - Security-posture-first list of sandboxes for running AI coding agents' code, ranked by isolation, egress control and secrets handling.
 * [Awesome AI Tokenomics](https://github.com/QuesmaOrg/awesome-ai-tokenomics) - Measuring, monitoring, and optimizing token spend in LLM and AI agent workflows.
 * [Awesome AI Agents](https://github.com/ianwieds/awesome-ai-agents) - AI agent frameworks, coding agents, browser agents, tools, platforms and research.
+* [Awesome MCP Servers (open-lists)](https://github.com/open-lists/awesome-mcp-servers) - Open-source Model Context Protocol servers, grouped by what they give an AI client access to.
+* [Awesome Dev Tools](https://github.com/open-lists/awesome-dev-tools) - Developer tools that work across languages: command line, Git, API clients, databases, containers and linters.
+* [Awesome Local Dev](https://github.com/open-lists/awesome-local-dev) - Local web development environments, MAMP and XAMPP alternatives, local HTTPS, mail catching and tunnels.
+* [Awesome Open Source Apps](https://github.com/open-lists/awesome-open-source-apps) - Open-source apps for everyday use on macOS, Windows, Linux, Android and iOS.
+* [Awesome PHP (open-lists)](https://github.com/open-lists/awesome-php) - Open-source PHP frameworks, libraries and tools, with the Nette ecosystem covered in depth.
+* [Awesome Privacy Analytics](https://github.com/open-lists/awesome-privacy-analytics) - Web and product analytics that work without cookies or run on your own server, with their SDKs.
+* [Awesome Czech & Slovak](https://github.com/open-lists/awesome-czech-slovak) - Software, websites and online services made in Czechia and Slovakia.
 
 * [Awesome First-PR Request](https://github.com/firstcontributions/first-contributions)
 * [Awesome Developer Conferences](https://github.com/Infrasity-Labs/awesome-developer-conferences) - A daily-updated directory of developer conferences worldwide.
