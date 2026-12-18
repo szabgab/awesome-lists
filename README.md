@@ -56,6 +56,7 @@ If for nothing else, then to provide an opportunity for someone who has not cont
 
 * [Awesome Jev](https://github.com/AbdelStark/awesome-typesafe-jev) - Source-backed resources for TypeSafe Jev, including SDKs, integrations, applications, and independent evaluations.
 * [Awesome YouTube Transcripts](https://github.com/tubeagentkit/awesome-youtube-transcripts) - Libraries, APIs, MCP servers, agent skills and apps for getting YouTube transcripts and subtitles.
+* [Awesome Website Blockers](https://github.com/Eric-World-dev/awesome-website-blockers) - Curated comparison of website blockers, short-video filters, local time trackers, and distraction-free study guides.
 
 ## README Lists
 
