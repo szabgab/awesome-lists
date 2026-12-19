@@ -145,3 +145,7 @@ If for nothing else, then to provide an opportunity for someone who has not cont
 * [Awesome Sketch](https://github.com/diessica/awesome-sketch) - Plugins and resources for Sketch.
 * [Awesome Adobe XD](https://github.com/AdobeXD/xd-awesome) - Adobe XD tools and resources.
 * [Awesome n8n Templates](https://github.com/ScraperNode/awesome-n8n-templates) - n8n workflow templates organized by category, integration, and use case
+* [Awesome MCP Servers](https://github.com/buttercannfly/awesome-mcp-servers) - CI-curated directory of Model Context Protocol servers with live URL, non-archived repo, and 180-day activity checks (145 entries).
+* [Awesome SEO Tools](https://github.com/buttercannfly/awesome-seo-tools) - CI-curated directory of technical SEO, GEO/llms.txt, rank tracking, and web analytics tools (130 entries).
+* [Awesome AI Skills](https://github.com/buttercannfly/awesome-ai-skills) - CI-curated directory of cross-platform Agent Skills (`SKILL.md`) for Claude Code, Codex, Cursor, Copilot, and Antigravity (130 entries).
+* [Awesome Games](https://github.com/buttercannfly/awesome-games) - CI-curated directory of browser/HTML5, indie, AI-built, and open-source games with automated link checks (145 entries).
