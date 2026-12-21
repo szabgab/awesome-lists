@@ -56,6 +56,7 @@ If for nothing else, then to provide an opportunity for someone who has not cont
 
 * [Awesome Jev](https://github.com/AbdelStark/awesome-typesafe-jev) - Source-backed resources for TypeSafe Jev, including SDKs, integrations, applications, and independent evaluations.
 * [Awesome YouTube Transcripts](https://github.com/tubeagentkit/awesome-youtube-transcripts) - Libraries, APIs, MCP servers, agent skills and apps for getting YouTube transcripts and subtitles.
+* [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Curated open directory of 60 browser-private clinical calculators, 52 evidence-based health quizzes across 28 specialties, 134,700+ Vietnam medical and BHYT facilities, 5 Agent Skills, and a read-only Remote MCP server.
 
 ## README Lists
 
