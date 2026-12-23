@@ -56,6 +56,8 @@ If for nothing else, then to provide an opportunity for someone who has not cont
 
 * [Awesome Jev](https://github.com/AbdelStark/awesome-typesafe-jev) - Source-backed resources for TypeSafe Jev, including SDKs, integrations, applications, and independent evaluations.
 * [Awesome YouTube Transcripts](https://github.com/tubeagentkit/awesome-youtube-transcripts) - Libraries, APIs, MCP servers, agent skills and apps for getting YouTube transcripts and subtitles.
+* [Awesome Bitcoin Events](https://github.com/itstomekk/awesome-bitcoin-events) - Community-edited list of Bitcoin conferences, hackathons, festivals and local meetups.
+* [Awesome Bitcoin Culture](https://github.com/itstomekk/awesome-bitcoin-culture) - Films, art, books, music and games about Bitcoin.
 
 ## README Lists
 
