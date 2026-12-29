@@ -120,6 +120,7 @@ If for nothing else, then to provide an opportunity for someone who has not cont
 * [Awesome Study Resources](https://github.com/StudentSuite/awesome-study-resources) - Exam prep and subject study resources for IB, IGCSE, GCSE, A-Level, AP, SAT, and ACT.
 * [Awesome SAT Resources](https://github.com/StudentSuite/awesome-sat-resources) - Official practice, mock tests, question banks, and study guides for the digital SAT.
 * [Awesome Skills & Plugins for Students](https://github.com/StudentSuite/awesome-skills-plugins-for-students) - AI coding agent skills and plugins for student coursework, exam prep, and college applications.
+* [Student Perks Anywhere](https://github.com/mamun-abdu/student-perks-anywhere) - Free tools, courses and fellowships for students outside the US, with eligibility details.
 
 ### Awesome Papers / Articles
 
